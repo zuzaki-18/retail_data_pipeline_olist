@@ -1,153 +1,114 @@
 # Retail Sales Data Engineering Pipeline
 
-A hands-on retail data engineering project using the Olist e-commerce
-dataset. The project covers data ingestion, exploration, cleaning,
-validation, MySQL integration, SQL analysis, and business reporting.
+## Project Overview
 
-## Project goals
+This project focuses on building a Retail Sales Data Engineering Pipeline using the Olist E-commerce Dataset.
 
--   Load and explore the Olist datasets using Python and Pandas.
--   Clean and validate the datasets while preserving the original raw
-    data.
--   Store the cleaned datasets in MySQL.
--   Use SQL to query, join, aggregate, and analyze the data.
--   Build business insights and visual reports using Power BI.
--   Document the work and version-control the project with Git and
-    GitHub.
+The project covers data ingestion, exploration, cleaning, validation, MySQL database integration, SQL querying, business analysis, and data visualization using Power BI.
 
-## Technology stack
+The workflow is intentionally manual and non-automated.
 
--   Python
--   Pandas
--   Jupyter Notebook in Visual Studio Code
--   MySQL Server and MySQL Workbench
--   SQLAlchemy and PyMySQL
--   Git and GitHub
--   Power BI
+## Technology Stack
 
-The workflow is intentionally manual and non-automated. No orchestration
-or scheduled pipeline framework is used.
+- **Programming Language:** Python
+- **Data Manipulation:** Pandas
+- **Development Environment:** Jupyter Notebook in VS Code
+- **Database:** MySQL Server
+- **Database Management:** MySQL Workbench
+- **Python–MySQL Connectivity:** SQLAlchemy and PyMySQL
+- **Version Control:** Git and GitHub
+- **Data Visualization:** Power BI
 
 ## Dataset
 
-The project uses these nine Olist CSV datasets:
+The project uses nine CSV datasets from the Olist E-commerce Dataset:
 
-1.  `categories.csv`
-2.  `customers.csv`
-3.  `geolocations.csv`
-4.  `older_reviews.csv`
-5.  `order_items.csv`
-6.  `order_payments.csv`
-7.  `orders.csv`
-8.  `products.csv`
-9.  `sellers.csv`
+1. `categories.csv`
+2. `customers.csv`
+3. `geolocations.csv`
+4. `older_reviews.csv`
+5. `order_items.csv`
+6. `order_payments.csv`
+7. `orders.csv`
+8. `products.csv`
+9. `sellers.csv`
 
-## Progress
+## Project Progress
 
-  -----------------------------------------------------------------------
-  Day                     Work completed          Status
-  ----------------------- ----------------------- -----------------------
-  Day 1                   Data ingestion: loaded  Complete
-                          the nine CSV datasets   
-                          into Pandas and         
-                          inspected their         
-                          structure.              
+### Day 1 – Data Ingestion
+- Loaded all nine CSV datasets into Pandas DataFrames.
+- Inspected dataset structure using `head()`, `tail()`, `shape`, `columns`, and `info()`.
+- Reviewed column names and data types.
 
-  Day 2                   Data exploration:       Complete
-                          examined columns, data  
-                          types, summaries,       
-                          missing values, unique  
-                          values, and             
-                          distributions.          
+### Day 2 – Data Exploration
+- Explored missing values and their percentages.
+- Practised `unique()`, `nunique()`, and `value_counts()`.
+- Examined dataset structures and relationships.
 
-  Day 3                   Data cleaning: cleaned  Complete
-                          the datasets, handled   
-                          data types and missing  
-                          values, and saved       
-                          cleaned CSV files       
-                          separately from raw     
-                          data.                   
+### Day 3 – Data Cleaning
+- Cleaned datasets individually.
+- Converted relevant date columns.
+- Preserved meaningful missing values.
+- Saved cleaned datasets separately from raw files.
 
-  Day 4                   Data validation:        Complete
-                          checked nulls,          
-                          duplicates, data types, 
-                          key uniqueness, valid   
-                          values, and             
-                          raw-versus-cleaned      
-                          dataset sizes.          
+### Day 4 – Data Validation
+- Checked missing values and duplicate records.
+- Validated data types and key uniqueness.
+- Reviewed business rules and valid ranges.
+- Compared raw and cleaned dataset shapes.
 
-  Day 5                   MySQL integration:      Complete
-                          prepared the cleaned    
-                          datasets for storage in 
-                          the MySQL database      
-                          `retail_pipeline_db`    
-                          using Python,           
-                          SQLAlchemy, and         
-                          PyMySQL.                
+### Day 5 – MySQL Integration
+- Connected the Python workflow with MySQL using SQLAlchemy and PyMySQL.
+- Used Pandas `to_sql()` to export cleaned datasets.
+- Worked with the MySQL database `retail_pipeline_db`.
 
-  Day 6                   SQL fundamentals:       Complete
-                          practised SELECT,       
-                          WHERE, ORDER BY, LIMIT, 
-                          aggregate functions,    
-                          GROUP BY, and           
-                          percentage              
-                          calculations.           
+### Day 6 – SQL Fundamentals
+- Practised `SELECT`, `WHERE`, `LIMIT`, and `ORDER BY`.
+- Learned aggregate functions: `COUNT()`, `SUM()`, `AVG()`, `MIN()`, and `MAX()`.
+- Practised `GROUP BY`.
+- Calculated percentages using subqueries.
 
-  Day 7                   SQL JOINs: practised    Complete
-                          INNER JOIN, LEFT JOIN,  
-                          multi-table joins,      
-                          revenue by customer     
-                          city, average review    
-                          score by order status,  
-                          and top customers by    
-                          payment value.          
+### Day 7 – SQL JOINs
+- Practised `INNER JOIN` and `LEFT JOIN`.
+- Joined customers, orders, payments, products, sellers, and reviews.
+- Performed multiple-table joins.
+- Calculated revenue by customer city.
+- Analysed average review scores by order status.
+- Identified the top 10 customers by payment value.
+- **Assessment: 10/10**
 
-  Day 8 onward            Continue SQL analysis,  Planned
-                          then develop Power BI   
-                          reporting and project   
-                          documentation.          
-  -----------------------------------------------------------------------
+### Day 8 – Advanced SQL and Business Analysis
+- Learned `CASE WHEN`.
+- Practised `DISTINCT`.
+- Learned `HAVING` for filtering grouped results.
+- Practised subqueries.
+- Analysed payments by payment type.
+- Worked on customer order-frequency analysis.
+- Analysed revenue by customer city.
 
-## SQL topics practised
+**Status:** Exercises prepared and solutions reviewed; execution and verification are pending.
 
--   Selecting and filtering records with `SELECT` and `WHERE`
--   Sorting and limiting results with `ORDER BY` and `LIMIT`
--   Aggregations with `COUNT`, `SUM`, `AVG`, `MIN`, and `MAX`
--   Grouping records with `GROUP BY`
--   Calculating percentages
--   Combining tables with `INNER JOIN` and `LEFT JOIN`
--   Joining multiple related tables
--   Business analysis using customer, order, payment, product, seller,
-    and review data
+## Project Rules
 
-## Repository structure
+- Follow a manual, non-automated workflow.
+- Use the agreed technology stack.
+- Work with the original Olist datasets.
+- Keep raw and cleaned data separate.
+- Do not introduce additional technologies without an explicit project scope change.
 
-The project currently uses the following main folders and file:
+## Remaining Work
 
-``` text
-retail-sales-data-pipeline/
-├── notebooks/
-├── src/
-├── requirements.txt
-├── .gitignore
-└── README.md
-```
+- Complete and verify Day 8 SQL exercises.
+- Continue SQL-based business analysis.
+- Build the Power BI dashboard.
+- Complete project documentation.
+- Review the overall project workflow.
+- Prepare the final project explanation.
 
-Additional data folders or files may be present locally. Raw and cleaned
-datasets, database credentials, passwords, and other secrets should not
-be committed to GitHub.
+## Project Deadline
 
-## Notes
+**31 December 2026**
 
--   Raw source data should remain separate from cleaned data.
--   Missing values should be handled according to their meaning;
-    meaningful missing values should not be filled arbitrarily.
--   SQL table and column names should be checked against the actual
-    MySQL schema before running queries.
--   The MySQL database used in the current project work is
-    `retail_pipeline_db`.
+## Repository
 
-## Current status
-
-**Days 1--7 completed.** The next phase is to continue SQL-based
-business analysis and then build the Power BI report.
+GitHub: https://github.com/zuzaki-18/retail_data_pipeline_olist
