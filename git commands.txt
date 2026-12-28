@@ -1,4 +1,7 @@
+git pull --rebase origin main
 git status
 git add .
 git commit -m "Your progress message"
 git push
+
+

@@ -22,3 +22,5 @@ data/processed/*
 # Keep the data folders in Git
 !data/raw/.gitkeep
 !data/processed/.gitkeep
+
+git.commands.txt
