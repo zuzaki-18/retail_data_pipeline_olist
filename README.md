@@ -1,114 +1,299 @@
 # Retail Sales Data Engineering Pipeline
 
-## Project Overview
+## 1. Project Overview
 
-This project focuses on building a Retail Sales Data Engineering Pipeline using the Olist E-commerce Dataset.
+The **Retail Sales Data Engineering Pipeline** is a hands-on data engineering project built using the Olist E-commerce Dataset.
 
-The project covers data ingestion, exploration, cleaning, validation, MySQL database integration, SQL querying, business analysis, and data visualization using Power BI.
+The objective is to work with raw retail sales data and transform it into structured, cleaned, validated, and analysis-ready data stored in a MySQL database.
 
-The workflow is intentionally manual and non-automated.
+The project covers the complete data workflow, starting from data ingestion and exploration to data cleaning, validation, database integration, SQL-based business analysis, and data visualization using Power BI.
 
-## Technology Stack
+This project follows a **manual, non-automated workflow** to understand each stage of the data engineering process and the role of each technology.
 
-- **Programming Language:** Python
-- **Data Manipulation:** Pandas
-- **Development Environment:** Jupyter Notebook in VS Code
-- **Database:** MySQL Server
-- **Database Management:** MySQL Workbench
-- **Python–MySQL Connectivity:** SQLAlchemy and PyMySQL
-- **Version Control:** Git and GitHub
-- **Data Visualization:** Power BI
+## 2. Project Objectives
 
-## Dataset
+- Understand and explore real-world retail sales data.
+- Perform data cleaning and preprocessing using Python and Pandas.
+- Validate data quality and consistency.
+- Integrate cleaned datasets into a MySQL database.
+- Develop SQL querying and business analysis skills.
+- Identify business insights related to orders, customers, payments, products, and delivery performance.
+- Build an interactive Power BI dashboard.
+- Maintain project documentation and version control using Git and GitHub.
 
-The project uses nine CSV datasets from the Olist E-commerce Dataset:
+## 3. Technology Stack
 
-1. `categories.csv`
-2. `customers.csv`
-3. `geolocations.csv`
-4. `older_reviews.csv`
-5. `order_items.csv`
-6. `order_payments.csv`
-7. `orders.csv`
-8. `products.csv`
-9. `sellers.csv`
+| Category | Technology |
+|---|---|
+| Programming Language | Python |
+| Data Manipulation | Pandas |
+| Development Environment | Jupyter Notebook in VS Code |
+| Database | MySQL Server |
+| Database Management | MySQL Workbench |
+| Python–MySQL Connectivity | SQLAlchemy and PyMySQL |
+| Version Control | Git |
+| Repository Hosting | GitHub |
+| Data Visualization | Power BI |
+| Python Environment | Existing virtual environment: surya1 |
 
-## Project Progress
+## 4. Dataset Description
+
+This project uses the **Olist Brazilian E-commerce Dataset**, which contains information about customers, orders, products, sellers, payments, reviews, and geographical locations.
+
+The project uses the following nine CSV datasets:
+
+| No. | Dataset | Description |
+|---|---|---|
+| 1 | categories.csv | Product category information |
+| 2 | customers.csv | Customer information |
+| 3 | geolocations.csv | Geographical location information |
+| 4 | older_reviews.csv | Customer review information |
+| 5 | order_items.csv | Individual items within orders |
+| 6 | order_payments.csv | Payment information |
+| 7 | orders.csv | Order details and status |
+| 8 | products.csv | Product information |
+| 9 | sellers.csv | Seller information |
+
+## 5. Project Workflow
+
+The project follows these major stages:
+
+1. Data ingestion
+2. Data exploration
+3. Data cleaning
+4. Data validation
+5. MySQL database integration
+6. SQL fundamentals
+7. SQL JOIN operations
+8. Advanced SQL and business analysis
+9. Advanced SQL business analysis
+10. Final SQL business analysis
+11. Power BI dashboard development
+12. Final documentation and project review
+
+## 6. Day-wise Project Progress
 
 ### Day 1 – Data Ingestion
+
 - Loaded all nine CSV datasets into Pandas DataFrames.
-- Inspected dataset structure using `head()`, `tail()`, `shape`, `columns`, and `info()`.
-- Reviewed column names and data types.
+- Inspected datasets using:
+  - `head()`
+  - `tail()`
+  - `shape`
+  - `columns`
+  - `info()`
+  - `dtypes`
+- Understood the structure of each dataset.
+- Kept raw source data separate from cleaned data.
 
 ### Day 2 – Data Exploration
-- Explored missing values and their percentages.
-- Practised `unique()`, `nunique()`, and `value_counts()`.
-- Examined dataset structures and relationships.
+
+- Explored dataset structures and column information.
+- Checked missing values and their percentages.
+- Practised:
+  - `unique()`
+  - `nunique()`
+  - `value_counts()`
+- Examined possible relationships between datasets.
+- Identified important columns and potential keys.
 
 ### Day 3 – Data Cleaning
+
 - Cleaned datasets individually.
-- Converted relevant date columns.
+- Inspected and handled missing values.
+- Checked duplicate records.
+- Converted relevant date columns into datetime format.
 - Preserved meaningful missing values.
-- Saved cleaned datasets separately from raw files.
+- Saved cleaned datasets separately from raw source files.
 
 ### Day 4 – Data Validation
-- Checked missing values and duplicate records.
-- Validated data types and key uniqueness.
-- Reviewed business rules and valid ranges.
-- Compared raw and cleaned dataset shapes.
 
-### Day 5 – MySQL Integration
-- Connected the Python workflow with MySQL using SQLAlchemy and PyMySQL.
-- Used Pandas `to_sql()` to export cleaned datasets.
-- Worked with the MySQL database `retail_pipeline_db`.
+- Checked missing values and duplicate records.
+- Validated column data types.
+- Checked key uniqueness.
+- Examined valid ranges and business rules.
+- Compared raw and cleaned dataset shapes.
+- Verified data consistency after cleaning.
+
+### Day 5 – MySQL Database Integration
+
+- Connected Python with MySQL.
+- Used SQLAlchemy and PyMySQL for database connectivity.
+- Exported cleaned Pandas DataFrames into MySQL using `to_sql()`.
+- Worked with the database:
+
+  `retail_pipeline_db`
+
+- Prepared the cleaned datasets for SQL querying and analysis.
 
 ### Day 6 – SQL Fundamentals
-- Practised `SELECT`, `WHERE`, `LIMIT`, and `ORDER BY`.
-- Learned aggregate functions: `COUNT()`, `SUM()`, `AVG()`, `MIN()`, and `MAX()`.
-- Practised `GROUP BY`.
-- Calculated percentages using subqueries.
 
-### Day 7 – SQL JOINs
-- Practised `INNER JOIN` and `LEFT JOIN`.
-- Joined customers, orders, payments, products, sellers, and reviews.
-- Performed multiple-table joins.
-- Calculated revenue by customer city.
-- Analysed average review scores by order status.
-- Identified the top 10 customers by payment value.
-- **Assessment: 10/10**
+Learned and practised SQL fundamentals using MySQL Workbench.
 
-### Day 8 – Advanced SQL and Business Analysis
-- Learned `CASE WHEN`.
-- Practised `DISTINCT`.
-- Learned `HAVING` for filtering grouped results.
-- Practised subqueries.
-- Analysed payments by payment type.
-- Worked on customer order-frequency analysis.
-- Analysed revenue by customer city.
+Topics covered:
 
-**Status:** Exercises prepared and solutions reviewed; execution and verification are pending.
+- `SELECT`
+- `WHERE`
+- `LIMIT`
+- `ORDER BY`
+- `ASC` and `DESC`
+- `COUNT()`
+- `SUM()`
+- `AVG()`
+- `MIN()`
+- `MAX()`
+- `GROUP BY`
+- Percentage calculations using subqueries
 
-## Project Rules
+### Day 7 – SQL JOIN Operations
+
+Practised combining multiple related tables.
+
+Topics covered:
+
+- `INNER JOIN`
+- `LEFT JOIN`
+- Joining orders with customers.
+- Joining orders with payments.
+- Joining orders with reviews.
+- Joining order items with products and sellers.
+- Multiple-table JOIN operations.
+- Revenue analysis by customer city.
+- Average review score by order status.
+- Top 10 customers by payment value.
+
+**Assessment: 10/10**
+
+### Day 8 – Advanced SQL
+
+Learned and practised advanced SQL concepts.
+
+Topics covered:
+
+- `CASE WHEN`
+- `DISTINCT`
+- `HAVING`
+- Subqueries
+- Conditional categorization.
+- Filtering grouped results.
+- Payment value classification.
+- Customer order-frequency analysis.
+- Revenue analysis by payment type.
+- Revenue analysis by customer city.
+
+### Day 9 – Advanced SQL Business Analysis
+
+Worked on date-based analysis, customer analysis, payment analysis, and business calculations.
+
+Topics covered:
+
+- Date extraction using `YEAR()` and `MONTH()`.
+- Date difference calculations using `DATEDIFF()`.
+- Unique customer counting using `COUNT(DISTINCT)`.
+- Customer order-frequency analysis.
+- Yearly payment revenue.
+- Payment-type percentage contribution.
+- Delivery-time classification.
+- Order-status percentage analysis.
+
+### Day 10 – Final SQL Business Analysis
+
+Final SQL business analysis exercises focus on:
+
+- Order counts by order status.
+- Order cancellation percentage.
+- Monthly order trends.
+- Overall payment revenue.
+- Monthly revenue analysis.
+- Revenue by payment type.
+- Top 10 cities by revenue.
+- Top 10 product categories by sales.
+- Average delivery time.
+- Average review score by order status.
+
+**Status:** Final Day 10 exercise completion and verification to be recorded.
+
+## 7. Project Folder Structure
+
+The project follows the existing VS Code project structure, with Python notebooks and SQL scripts maintained separately.
+
+```text
+retail-sales-data-pipeline/
+│
+├── notebooks/
+│   ├── Python and Pandas notebooks
+│   └── MySQL data export notebook
+│
+├── sql/
+│   ├── day_06_sql_fundamentals.sql
+│   ├── day_07_sql_joins.sql
+│   ├── day_08_advanced_sql.sql
+│   ├── day_09_business_analysis.sql
+│   └── day_10_final_business_analysis.sql
+│
+├── src/
+│
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
+
+*The folder structure above represents the intended organization. Retain existing files and folders rather than renaming or replacing your current project structure.*
+
+## 8. Database Information
+
+**Database Name:** `retail_pipeline_db`
+
+**Database:** MySQL
+
+The database contains the cleaned datasets exported from Python using SQLAlchemy and PyMySQL.
+
+SQL queries are written and executed directly in **MySQL Workbench**.
+
+SQL scripts are stored separately in the project's `sql` folder and maintained using Git.
+
+## 9. Business Analysis Areas
+
+The project explores several retail business areas:
+
+| Business Area | Analysis |
+|---|---|
+| Orders | Order status, order volume, cancellations |
+| Customers | Customer activity and order frequency |
+| Payments | Revenue, payment types, average payment |
+| Products | Product categories and sales |
+| Sellers | Seller-related order item information |
+| Delivery | Delivery duration and performance |
+| Reviews | Customer satisfaction and review scores |
+| Geography | Revenue and customer distribution by city |
+
+
+## 10. Project Scope and Working Principles
 
 - Follow a manual, non-automated workflow.
 - Use the agreed technology stack.
 - Work with the original Olist datasets.
-- Keep raw and cleaned data separate.
+- Maintain separation between raw and cleaned data.
+- Store Python notebooks and SQL scripts separately.
+- Use Git and GitHub to track project progress.
 - Do not introduce additional technologies without an explicit project scope change.
 
-## Remaining Work
+Automated orchestration tools such as Airflow and additional platforms such as Databricks are outside the agreed project scope.
 
-- Complete and verify Day 8 SQL exercises.
-- Continue SQL-based business analysis.
-- Build the Power BI dashboard.
-- Complete project documentation.
-- Review the overall project workflow.
-- Prepare the final project explanation.
-
-## Project Deadline
+## 11. Project Deadline
 
 **31 December 2026**
 
-## Repository
+## 12. GitHub Repository
 
-GitHub: https://github.com/zuzaki-18/retail_data_pipeline_olist
+**Repository:** [retail_data_pipeline_olist](https://github.com/zuzaki-18/retail_data_pipeline_olist)
+
+The repository contains the project notebooks, SQL scripts, documentation, and other project files.
+
+---
+
+**Project:** Retail Sales Data Engineering Pipeline  
+**Dataset:** Olist Brazilian E-commerce Dataset  
+**Workflow:** Manual and non-automated  
+**Current Progress:** Days 1–9 completed; Day 10 in progress  
+**Final Goal:** Complete the SQL analysis, Power BI dashboard, documentation, and final project review.
